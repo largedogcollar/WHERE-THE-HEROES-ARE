@@ -1,0 +1,30 @@
+{
+  "chapter": 1,
+  "timezone": "Asia/Tokyo",
+  "operator_name": null,
+  "accepted_at": null,
+  "regulus": {
+    "belief": 60,
+    "stamina": 100,
+    "latex_stage": 0,
+    "abilities": { "power": 4, "speed": 3, "sense": 2, "grit": 4 }
+  },
+  "hayate_stage": 1,
+  "missions": { "1": "pending", "2": "pending", "3": "pending", "4": "pending" },
+  "clues": { "1": false, "2": false, "3": false, "4": false, "5": false },
+  "rests_taken": 0,
+  "resting_until": null,
+  "off_duty_since": null,
+  "off_duty_total_hours": 0,
+  "final_words_tone": null,
+  "belief_orders": [],
+  "after_pending": false,
+  "minase_pending": false,
+  "minase": { "伝える": 0, "伏せる": 0, "問う": 0 },
+  "called": [],
+  "last_mission": null,
+  "risky_sends": 0,
+  "current_dispatch": null,
+  "log": [],
+  "ending": null
+}
