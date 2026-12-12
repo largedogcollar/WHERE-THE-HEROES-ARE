@@ -2,7 +2,7 @@
 
 ヒーロー協会のオペレーターになって、獅子の獣人ヒーロー・レグルスを任務に送り出すゲームです。AIとのチャットだけで遊びます。任務には現実の時間がかかり、帰還報告は帰還時刻に届きます。
 
-itch.io で公開している同名のゲームを元にした、チャット版です。
+itch.io で公開している同名のゲーム([WHERE THE HEROES ARE (preview)](https://largedogcollar.itch.io/where-the-heroes-are-preview)、成人向け)を元にした、チャット版です。
 
 [English](#english) / [繁體中文](#繁體中文)
 
@@ -91,6 +91,8 @@ saves/                 遊んでいる間のセーブ(リポジトリには含�
 
 WHERE THE HEROES ARE (AI agent edition) is a chat game. You play an operator at the Hero Association and send Regulus, a lion-beast hero, out on missions. Missions take real time, and his report arrives when he returns.
 
+It is based on the game of the same name on itch.io: [WHERE THE HEROES ARE (preview)](https://largedogcollar.itch.io/where-the-heroes-are-preview) (for adults; non-Japanese languages are in preview).
+
 ### Content notes
 
 - In Chapter 1, Regulus takes on the search for a missing gym trainer.
@@ -123,6 +125,8 @@ The rules and scenario are written in Japanese. The AI writes the story in your 
 ## 繁體中文
 
 WHERE THE HEROES ARE（AI 代理版）是一款在聊天中遊玩的遊戲。你扮演英雄協會的接線員，派遣獅子獸人英雄雷古勒斯（Regulus）出任務。任務會花費現實時間，他回來時會送來回報。
+
+本作改編自 itch.io 上的同名遊戲：[WHERE THE HEROES ARE (preview)](https://largedogcollar.itch.io/where-the-heroes-are-preview)（成人向；日文以外的語言為預覽版）。
 
 ### 內容說明
 
