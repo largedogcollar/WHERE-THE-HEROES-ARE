@@ -19,6 +19,8 @@
 3. `characters/regulus.md` — レグルスのキャラシート
 4. `chapters/ch1/scenario.md` — 第1章のシナリオ
 
+仲間のヒーロー(`characters/sirius.md`、`characters/aldebaran.md`、`characters/raiga.md`)は第1章に登場しません。雑談でレグルスが話題にしたときだけ読みます。
+
 `rules/gm.md` で「第1章「〜」」とあるのは `chapters/ch1/scenario.md` の節、「キャラシート」は `characters/regulus.md` のことです。
 
 ## ゲームの場所(`$GAME_DIR`)

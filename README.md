@@ -78,6 +78,7 @@ CLAUDE.md              AGENTS.md への案内
 rules/gm.md            ゲームマスターのルール
 rules/state.md         セーブの形式とエンジンのコマンド
 characters/regulus.md  レグルスのキャラシート
+characters/(ほか3人)  仲間のヒーロー(第1章には登場しない)
 chapters/ch1/          第1章のシナリオ(ネタバレ)
 engine/engine.py       計算・状態の書き換え・検証
 engine/test_engine.py  エンジンの動作確認
